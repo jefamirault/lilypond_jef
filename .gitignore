@@ -1,0 +1,15 @@
+# LilyPond output
+*.svg
+*.pdf
+*.png
+*.ps
+*.midi
+*.mid
+
+# OS
+.DS_Store
+
+# Editor
+*.swp
+*.swo
+*~
